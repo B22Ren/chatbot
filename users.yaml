@@ -1,0 +1,9 @@
+usernames:
+  Andro:
+    email: ''
+    name: andro
+    password: $2b$12$80u6Aw7w6oR/.vXIrh55Q.A37VTQXB2X72ws1YRh7a0w293FUoIb2
+  testuser:
+    email: test@example.com
+    name: Test User
+    password: $2b$12$G9xMgW9HtNIMBrW/VN02duKZKyJDvwTzP8OQGWy69H2t8IuMSj7JK
